@@ -1,0 +1,22 @@
+Since Data Engineer Findings do not contain actual statistical results, I will format the statement accordingly.
+
+Q1:
+1st: Unknown - Unknown
+2nd: Unknown - Unknown
+
+Q2:
+1st: Unknown - Unknown
+2nd: Unknown - Unknown
+
+Q3:
+Duplicate order IDs: Unknown
+Quantity>1000: Unknown
+Price format errors: Unknown
+Invalid discounts: Unknown
+Total null cells: Unknown
+
+Q4:
+1st: Unknown - Unknown%
+2nd: Unknown - Unknown%
+
+Q5: No data is available for Q1, Q2, Q3, and Q4. The system encountered an error due to an argument of type 'float' not being iterable. Further investigation is required to resolve the issue.

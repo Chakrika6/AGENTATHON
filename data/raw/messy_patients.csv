@@ -1,0 +1,7 @@
+patient_id,age,blood_pressure,heart_rate,diagnosis_code,doctor_notes
+101,45,120/80,72,A1,Patient is stable
+102,52,,105,B2,Elevated heart rate noted. Needs followup.
+103,ERR_AGE,140/90,88,,Complains of chest pain. Missing diagnosis code.
+104,29,110/70,-,A1,Routine checkup. Values normal.
+105,61,90/60,50,C3,Patient experiencing dizziness. Hypotension?
+106,44,,99,,Unknown vitals.
